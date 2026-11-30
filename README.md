@@ -173,7 +173,3 @@ S.E. acknowledges funding support from the Cambridge ESRC: Cam-DPT and the Hardi
 
 Sarah Erskine, [@SCErskine](https://github.com/SCErskine)
 sce32@cam.ac.uk
-
-## Licence
-
-[Add a licence here, e.g. MIT for the code. See https://choosealicense.com]
