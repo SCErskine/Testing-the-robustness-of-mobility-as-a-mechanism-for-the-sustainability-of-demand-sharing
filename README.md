@@ -28,12 +28,12 @@ The analysis has three stages:
 | File | Description | Corresponds to |
 | --- | --- | --- |
 | `Base model re creation.R` | Reproduction of the Lewis *et al.* (2014) model. Parameters can be fixed at base values, or sampled randomly for sensitivity testing (see [Running the model](#running-the-model)) | Step 1 (Reproduction) and Step 2 (Parameter sensitivity) |
-| `FN 20k sims full results.xlsx` | Output of the 20,000 global sensitivity simulations ("fix none": all parameters varied) | Step 2, Figure 2 |
-| `Variable threshold amendment.R` | The migration threshold `thresh` is an individual-level, heritable trait subject to mutation | Mobility amendment 1, Figure 3 |
-| `Groups in lattice variable MC.R` | The 20 locations are arranged on a 5 x 4 lattice and migration cost scales with Euclidean distance | Mobility amendment 2 |
-| `Starting proportion of hunters.R` | The starting proportion of hunters is sampled between 0 and 1 | Hunting amendment 1, Figure 4A |
-| `Binary w 0.05 0.875.R` | Hunting propensity is binary: every agent has the mean propensity of its phenotype (hunters 0.875, free-riders 0.05) | Hunting amendment 2 |
-| `Continuous propensity.R` | Hunting propensity `w` is a continuous, heritable trait with no H/F alleles; run for extended durations | Hunting amendment 2, Figure 4B |
+| `FN 20k sims full results.xlsx` | Output of the 20,000 global sensitivity simulations ("fix none": all parameters varied) | Step 2 |
+| `Variable threshold amendment.R` | The migration threshold `thresh` is an individual-level, heritable trait subject to mutation | Amendment 1 |
+| `Groups in lattice biased migration.R` | The 20 locations are arranged on a 5 x 4 lattice and migration is biased to closer groups | Amendment 2 |
+| `Starting proportion of hunters.R` | The starting proportion of hunters is sampled between 0 and 1 | Amendment 3 |
+| `Binary w 0.05 0.875.R` | Hunting propensity is binary: every agent has the mean propensity of its phenotype (hunters 0.875, free-riders 0.05) | Amendment 4 |
+| `Continuous propensity.R` | Hunting propensity `w` is a continuous, heritable trait with no H/F alleles; run for extended durations | Amendment 5 |
 
 ---
 
@@ -149,8 +149,6 @@ Figure 2 shows histograms of each parameter's values for the simulations in whic
 ---
 
 ## Citation
-
-If you use this code or data, please cite the paper:
 
 ```
 Erskine, S. & Dyble, M. [Year]. Testing the robustness of mobility as a mechanism
