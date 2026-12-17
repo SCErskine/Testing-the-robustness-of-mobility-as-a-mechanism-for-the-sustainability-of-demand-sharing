@@ -19,7 +19,6 @@ run_simulation <- function(sim) {
 #   MC = runif(1, min = 0, max = 2)
     HC = 0.4
 #   HC = runif(1, min = 0, max = 2)
-#    thresh = -20    # For sedentary simulations
     thresh = 0.5 
 #   thresh = runif(1, min = -5, max = 5)  
     peak = 35   
