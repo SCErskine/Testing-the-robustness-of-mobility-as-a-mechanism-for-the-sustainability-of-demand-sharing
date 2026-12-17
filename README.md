@@ -33,7 +33,7 @@ The analysis has three stages:
 | `Groups in lattice biased migration.R` | The 20 locations are arranged on a 5 x 4 lattice and migration is biased to closer groups | Amendment 2 |
 | `Starting proportion of hunters.R` | The starting proportion of hunters is sampled between 0 and 1 | Amendment 3 |
 | `Binary w 0.05 0.875.R` | Hunting propensity is binary: every agent has the mean propensity of its phenotype (hunters 0.875, free-riders 0.05) | Amendment 4 |
-| `Continuous propensity.R` | Hunting propensity `w` is a continuous, heritable trait with no H/F alleles; run for extended durations | Amendment 5 |
+| `Continuous propensity.R` | Hunting propensity `w` is a continuous, heritable trait with no H/F alleles; run for extended durations | Amendment 4 |
 
 ---
 
@@ -74,7 +74,6 @@ In `Base model re creation.R`, each parameter has a fixed base-value line follow
 dens = runif(1, min = 0, max = 1)
 ```
 
-For the sedentary comparison, set `thresh = -20` (so agents never migrate).
 
 ### Model parameters
 
@@ -132,7 +131,7 @@ Figure 2 shows histograms of each parameter's values for the simulations in whic
 | Original model | Amended model | Result |
 | --- | --- | --- |
 | Migration threshold `thresh` is fixed across all agents and time | Threshold is variable and heritable | No impact on population survival |
-| All agents pay a fixed cost `MC` when migrating | Locations on a lattice; `MC` varies with distance | No impact on population survival |
+| Agents move to any group with equal probbility | Locations on a lattice; movement bias in favour of neighbouring groups | No impact on population survival |
 | Hunters have propensity 0.75-1, free-riders 0-0.1 | Hunters hunt (*w* = 1), free-riders do not (*w* = 0) | No impact on population survival |
 | As above | Hunters 0.875, free-riders 0.05 | No impact on population survival |
 | As above | Propensity to hunt is continuous and heritable | Minimal impact within 1,500 years; populations do not survive beyond c.15,000 years |
