@@ -20,8 +20,7 @@ run_simulation <- function(sim) {
     #   MC = runif(1, min = 0, max = 2)
     HC = 0.4
     #   HC = runif(1, min = 0, max = 2)
-    #    thresh = -20    # For sedentary simulations
-    # Only amendment: each family has an individual heritable migration threshold.
+    # Amendment: each family has an individual heritable migration threshold.
     thresh_min <- -5
     thresh_max <- 5
     thresh_mut_sd <- 0.05
